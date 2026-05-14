@@ -5,7 +5,7 @@ description: >
   required skills, preferred qualifications, and ATS keyword matching strategies.
   Designed for product-based companies, startups, enterprise roles, and recruiter screening systems.
 version: 1.0.0
-author: ChatGPT
+author: Cherish
 category: career
 tags:
   - ATS
